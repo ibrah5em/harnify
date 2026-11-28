@@ -20,7 +20,7 @@ stay outside it. `plugin/README.md` and `plugin/LICENSE` are copies of the root 
   `rtl-arabic-web`, `web-a11y`)
 - `plugin/.claude-plugin/plugin.json`; the marketplace is `.claude-plugin/marketplace.json`
 
-Load it for one session with `claude --plugin-dir ~/projects/harnify/plugin`. Check it with
+Load it for one session with `claude --plugin-dir ~/projects/Archive/harnify/plugin`. Check it with
 `claude plugin validate plugin --profile directory`.
 
 ## How we work here

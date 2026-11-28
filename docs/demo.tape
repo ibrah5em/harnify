@@ -17,7 +17,7 @@ Hide
 Type "cd $(mktemp -d) && git init -q -b main && clear" Enter
 Show
 
-Type "claude --plugin-dir ~/projects/harnify" Enter
+Type "claude --plugin-dir ~/projects/Archive/harnify" Enter
 Hide
 # The trust dialog defaults to "No, exit".
 Wait+Screen@30s /trust this folder/

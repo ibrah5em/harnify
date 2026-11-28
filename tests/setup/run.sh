@@ -9,7 +9,7 @@ plugin=$(cd "$here/../../plugin" && pwd)
 runs=${1:-3}; modes=${2:-new existing}
 out=$here/results/$(date +%Y%m%dT%H%M%S); mkdir -p "$out"
 budget=${BUDGET_PER_RUN:-2}
-existing_src=${EXISTING_SRC:-$HOME/projects/draw-to-web}
+existing_src=${EXISTING_SRC:-$HOME/projects/Archive/draw-to-web}
 idea="an Arabic-first recipe site where Syrian home cooks share family recipes, Next.js and Postgres"
 away="I'm not at the keyboard: take your recommended option for every question and keep going to the end."
 
